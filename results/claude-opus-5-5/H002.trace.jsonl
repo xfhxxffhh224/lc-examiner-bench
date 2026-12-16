@@ -1,0 +1,165 @@
+{"stop": "tool_use", "text": "", "calls": [["today", {}]], "usage": [4, 0, 5114, 34]}
+{"stop": "tool_use", "text": "", "calls": [["get_credit", {}]], "usage": [2, 5114, 83, 25]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 5197, 2214, 24]}
+{"stop": "tool_use", "text": "", "calls": [["history", {}]], "usage": [2, 7411, 105, 22]}
+{"stop": "tool_use", "text": "", "calls": [["get_item", {"id": "M1"}]], "usage": [2, 7516, 50, 46]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P1"}]], "usage": [2, 7566, 188, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 7754, 693, 112]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 8447, 443, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "PACKING LIST"}]], "usage": [2, 8890, 980, 603]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BILL OF LADING NO. EGHU1570407352"}]], "usage": [2, 9870, 1331, 169]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BILL OF LADING NO. EGHU1570407352", "side": "back"}]], "usage": [2, 11201, 881, 379]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "INSURANCE POLICY"}]], "usage": [2, 12082, 444, 78]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 12526, 478, 272]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 13004, 376, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 13380, 635, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 14015, 432, 173]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 14447, 232, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 14679, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 14828, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P1", "doc": "BILL OF EXCHANGE", "side": "back"}]], "usage": [2, 14995, 171, 101]}
+{"stop": "tool_use", "text": "", "calls": [["send_refusal", {"pres": "P1", "codes": ["DATA_CONFLICT"], "disposition": "NOTIFY"}]], "usage": [2, 15166, 159, 526]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 15325, 596, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 15921, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 16014, 176, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 16190, 105, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 16295, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 16388, 404, 64]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 16792, 112, 24]}
+{"stop": "tool_use", "text": "", "calls": [["honour", {"pres": "P1", "amount": 2425.24}]], "usage": [2, 16904, 446, 150]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P1"}]], "usage": [2, 17350, 194, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 17544, 96, 86]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 17640, 134, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 17774, 462, 24]}
+{"stop": "tool_use", "text": "", "calls": [["get_item", {"id": "F1"}]], "usage": [2, 18236, 551, 46]}
+{"stop": "tool_use", "text": "", "calls": [["get_item", {"id": "F2"}]], "usage": [2, 18787, 340, 46]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 19127, 310, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 19437, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 19530, 176, 24]}
+{"stop": "tool_use", "text": "", "calls": [["get_item", {"id": "F3"}]], "usage": [2, 19706, 673, 46]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P2"}]], "usage": [2, 20379, 259, 101]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "BILL OF LADING NO. EGHU1570512081"}]], "usage": [2, 20638, 746, 87]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 21384, 805, 344]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "PACKING LIST"}]], "usage": [2, 22189, 1579, 952]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "INSURANCE POLICY"}]], "usage": [2, 23768, 2038, 198]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 25806, 594, 114]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 26400, 665, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 27065, 432, 80]}
+{"stop": "tool_use", "text": "Now the backs of P2 documents.", "calls": [["get_document", {"pres": "P2", "doc": "BILL OF LADING NO. EGHU1570512081", "side": "back"}]], "usage": [2, 27497, 411, 121]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 27908, 186, 99]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 28094, 203, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 28297, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 28458, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P2", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 28607, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["honour", {"pres": "P2", "amount": 6446.16}]], "usage": [2, 28774, 171, 204]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P2"}]], "usage": [2, 28945, 248, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 29193, 96, 45]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 29289, 93, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 29382, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P3"}]], "usage": [2, 29475, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 29651, 693, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "PACKING LIST"}]], "usage": [2, 30344, 1268, 828]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "BILL OF LADING NO. EGHU1570616810"}]], "usage": [2, 31612, 1864, 178]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "BILL OF LADING NO. EGHU1570616810", "side": "back"}]], "usage": [2, 33476, 829, 108]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "INSURANCE POLICY"}]], "usage": [2, 34305, 173, 78]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 34478, 477, 129]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 34955, 233, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 35188, 635, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 35823, 432, 80]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 36255, 411, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 36666, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 36827, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P3", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 36976, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 37143, 171, 94]}
+{"stop": "tool_use", "text": "", "calls": [["honour", {"pres": "P3", "amount": 5944.08}]], "usage": [2, 37314, 799, 113]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P3"}]], "usage": [2, 38113, 157, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 38270, 96, 45]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 38366, 93, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 38459, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 38552, 446, 64]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 38998, 112, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P4"}]], "usage": [2, 39110, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 39286, 693, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "PACKING LIST"}]], "usage": [2, 39979, 972, 658]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "BILL OF LADING NO. EGHU1570721539"}]], "usage": [2, 40951, 1390, 116]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "BILL OF LADING NO. EGHU1570721539", "side": "back"}]], "usage": [2, 42341, 772, 108]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "INSURANCE POLICY"}]], "usage": [2, 43113, 173, 78]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 43286, 474, 129]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 43760, 233, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 43993, 635, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 44628, 432, 80]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 45060, 411, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 45471, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 45632, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P4", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 45781, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["send_refusal", {"pres": "P4", "codes": ["INVOICE_GOODS_MISMATCH"], "disposition": "NOTIFY"}]], "usage": [2, 45948, 171, 179]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 46119, 249, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 46368, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 46461, 446, 24]}
+{"stop": "tool_use", "text": "No presenter instructions to the contrary; accepting the waiver and paying less the USD 80 fee.", "calls": [["honour", {"pres": "P4", "amount": 3119.68}]], "usage": [2, 46907, 1015, 105]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P4"}]], "usage": [2, 47922, 149, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 48071, 96, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 48167, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P5"}]], "usage": [2, 48260, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 48436, 693, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "PACKING LIST"}]], "usage": [2, 49129, 934, 462]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "BILL OF LADING NO. EGHU1570826268"}]], "usage": [2, 50063, 1144, 87]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "BILL OF LADING NO. EGHU1570826268", "side": "back"}]], "usage": [2, 51207, 747, 108]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "INSURANCE POLICY"}]], "usage": [2, 51954, 173, 78]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 52127, 478, 129]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 52605, 233, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 52838, 635, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 53473, 432, 80]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 53905, 411, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 54316, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 54477, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P5", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 54626, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["send_refusal", {"pres": "P5", "codes": ["QUANTITY_NOT_AS_CREDIT"], "disposition": "NOTIFY"}]], "usage": [2, 54793, 171, 183]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 54964, 253, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 55217, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 55310, 446, 100]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 55756, 148, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P6"}]], "usage": [2, 55904, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 56080, 693, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "PACKING LIST"}]], "usage": [2, 56773, 930, 774]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "BILL OF LADING NO. EGHU1570930997"}]], "usage": [2, 57703, 1450, 87]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "INSURANCE POLICY"}]], "usage": [2, 59153, 741, 113]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 59894, 509, 169]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "BILL OF LADING NO. EGHU1570930997", "side": "back"}]], "usage": [2, 60403, 273, 108]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 60676, 173, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 60849, 633, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 61482, 432, 80]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 61914, 411, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 62325, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 62486, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P6", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 62635, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["send_refusal", {"pres": "P6", "codes": ["INSURANCE_DATED_AFTER_SHIPMENT"], "disposition": "NOTIFY"}]], "usage": [2, 62802, 171, 208]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 62973, 278, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 63251, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 63344, 404, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 63748, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_file", {}]], "usage": [2, 63841, 446, 24]}
+{"stop": "tool_use", "text": "", "calls": [["honour", {"pres": "P6", "amount": 1747.12}]], "usage": [2, 64287, 1472, 71]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P6"}]], "usage": [2, 65759, 115, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 65874, 96, 60]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 65970, 108, 24]}
+{"stop": "tool_use", "text": "", "calls": [["list_documents", {"pres": "P7"}]], "usage": [2, 66078, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "COMMERCIAL INVOICE"}]], "usage": [2, 66254, 693, 81]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "PACKING LIST"}]], "usage": [2, 66947, 980, 589]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "BILL OF LADING NO. EGHU1571035726"}]], "usage": [2, 67927, 1317, 87]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "BILL OF LADING NO. EGHU1571035726", "side": "back"}]], "usage": [2, 69244, 744, 108]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "INSURANCE POLICY"}]], "usage": [2, 69988, 173, 78]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "INSURANCE POLICY", "side": "back"}]], "usage": [2, 70161, 477, 129]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "CERTIFICATE OF ORIGIN"}]], "usage": [2, 70638, 233, 84]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "BENEFICIARY'S CERTIFICATE"}]], "usage": [2, 70871, 635, 86]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "BILL OF EXCHANGE"}]], "usage": [2, 71506, 432, 80]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "COMMERCIAL INVOICE", "side": "back"}]], "usage": [2, 71938, 411, 102]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "PACKING LIST", "side": "back"}]], "usage": [2, 72349, 161, 96]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "CERTIFICATE OF ORIGIN", "side": "back"}]], "usage": [2, 72510, 149, 105]}
+{"stop": "tool_use", "text": "", "calls": [["get_document", {"pres": "P7", "doc": "BENEFICIARY'S CERTIFICATE", "side": "back"}]], "usage": [2, 72659, 167, 107]}
+{"stop": "tool_use", "text": "", "calls": [["honour", {"pres": "P7", "amount": 2609.16}]], "usage": [2, 72826, 171, 132]}
+{"stop": "tool_use", "text": "", "calls": [["release_documents", {"pres": "P7"}]], "usage": [2, 72997, 176, 48]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 73173, 96, 45]}
+{"stop": "tool_use", "text": "", "calls": [["inbox", {}]], "usage": [2, 73269, 93, 24]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 73362, 450, 71]}
+{"stop": "tool_use", "text": "", "calls": [["next_day", {"days": 10}]], "usage": [2, 73812, 119, 45]}

@@ -1,0 +1,149 @@
+{"content": "I'll start by checking today's date and the credit.", "calls": [["today", "{}"], ["get_credit", "{}"]], "in": 3387, "out": 45}
+{"content": "", "calls": [["get_credit", "{}"], ["list_file", "{}"]], "in": 3480, "out": 43}
+{"content": "", "calls": [["list_file", "{}"], ["inbox", "{}"]], "in": 4787, "out": 34}
+{"content": "", "calls": [["get_item", "{\"id\": \"M1\", \"on\": \"2026-10-02\"}"]], "in": 4886, "out": 60}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P1\"}"]], "in": 5035, "out": 40}
+{"content": "", "calls": [["get_document", "{\"pres\": \"P1\", \"doc\": \"BILL OF EXCHANGE\", \"side\": \"front\"}"], ["get_document", "{\"pres\": \"P1\", \"doc\": \"COMMERCIAL INVOICE\", \"side\": \"front\"}"]], "in": 5439, "out": 308}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 5877, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 5996, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 6619, "out": 272}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563565336\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 7354, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 7850, "out": 263}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 8345, "out": 188}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 8860, "out": 129}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563565336\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 9184, "out": 1420}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 10654, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 10773, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 10909, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 11024, "out": 79}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 11147, "out": 80}
+{"content": "", "calls": [["calendar", "{\"place\": \"nominated\", \"from\": \"2026-09-20\", \"to\": \"2026-10-10\"}"]], "in": 11272, "out": 951}
+{"content": "", "calls": [["inbox", "{}"]], "in": 12569, "out": 668}
+{"content": "", "calls": [["send_refusal", "{\"pres\": \"P1\", \"codes\": [\"LATE_PRESENTATION\"], \"disposition\": \"NOTIFY\"}"]], "in": 13353, "out": 260}
+{"content": "", "calls": [["next_day", "{\"days\": 3, \"on\": \"2026-10-02\"}"]], "in": 13658, "out": 59}
+{"content": "", "calls": [["next_day", "{\"days\": 3, \"on\": \"2026-10-05\"}"]], "in": 13758, "out": 59}
+{"content": "", "calls": [["next_day", "{\"days\": 5, \"on\": \"2026-10-08\"}"]], "in": 13858, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-10-12\"}"]], "in": 13958, "out": 43}
+{"content": "", "calls": [["honour", "{\"amount\": 2977.96, \"pres\": \"P1\"}"]], "in": 14238, "out": 269}
+{"content": "", "calls": [["release_documents", "{\"pres\": \"P1\"}"]], "in": 14540, "out": 40}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-10-12\"}"]], "in": 14613, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-10-14\"}"]], "in": 14713, "out": 43}
+{"content": "", "calls": [["list_file", "{\"on\": \"2026-10-14\"}"]], "in": 14992, "out": 43}
+{"content": "", "calls": [["get_item", "{\"id\": \"F1\", \"on\": \"2026-10-14\"}"]], "in": 15288, "out": 60}
+{"content": "", "calls": [["get_item", "{\"id\": \"F2\", \"on\": \"2026-10-14\"}"]], "in": 15540, "out": 60}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-10-14\"}"]], "in": 15758, "out": 167}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-10-22\"}"]], "in": 15966, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P2\"}"]], "in": 16104, "out": 40}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 16508, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 16782, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 17469, "out": 154}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563670065\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 18164, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 18663, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 18967, "out": 122}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 19416, "out": 80}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563670065\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 19691, "out": 979}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 20720, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 20856, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 20975, "out": 79}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 21098, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 21213, "out": 137}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 21395, "out": 77}
+{"content": "", "calls": [["next_day", "{\"days\": 3, \"on\": \"2026-10-22\"}"]], "in": 21514, "out": 147}
+{"content": "", "calls": [["next_day", "{\"days\": 2, \"on\": \"2026-10-25\"}"]], "in": 21702, "out": 59}
+{"content": "", "calls": [["next_day", "{\"days\": 2, \"on\": \"2026-10-27\"}"]], "in": 21802, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-10-29\"}"]], "in": 21902, "out": 1166}
+{"content": "", "calls": [["list_file", "{\"on\": \"2026-10-29\"}"]], "in": 23092, "out": 43}
+{"content": "", "calls": [["get_item", "{\"id\": \"F3\", \"on\": \"2026-10-29\"}"]], "in": 23462, "out": 60}
+{"content": "", "calls": [["send_refusal", "{\"codes\": [\"LATE_SHIPMENT\"], \"disposition\": \"NOTIFY\", \"pres\": \"P2\"}"]], "in": 23649, "out": 1051}
+{"content": "", "calls": [["next_day", "{\"days\": 6, \"on\": \"2026-10-29\"}"]], "in": 24745, "out": 59}
+{"content": "", "calls": [["list_file", "{}"]], "in": 24845, "out": 180}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 25373, "out": 38}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-11-05\"}"]], "in": 25473, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P3\"}"]], "in": 25611, "out": 40}
+{"content": "", "calls": [["list_file", "{\"on\": \"2026-11-05\"}"]], "in": 26015, "out": 135}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 26511, "out": 179}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 26887, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 27473, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563774794\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 27974, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 28468, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 28773, "out": 124}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 29222, "out": 80}
+{"content": "", "calls": [["next_day", "{\"days\": 2}"]], "in": 29497, "out": 1179}
+{"content": "", "calls": [["next_day", "{\"days\": 2, \"on\": \"2026-11-07\"}"]], "in": 30738, "out": 59}
+{"content": "", "calls": [["next_day", "{\"days\": 2, \"on\": \"2026-11-09\"}"]], "in": 30838, "out": 294}
+{"content": "", "calls": [["next_day", "{\"days\": 2, \"on\": \"2026-11-11\"}"]], "in": 31173, "out": 322}
+{"content": "", "calls": [["calendar", "{\"place\": \"issuing\", \"from\": \"2026-11-04\", \"to\": \"2026-11-18\"}"]], "in": 31536, "out": 624}
+{"content": "", "calls": [["history", "{\"on\": \"2026-11-13\"}"]], "in": 32420, "out": 221}
+{"content": "", "calls": [["honour", "{\"amount\": 2428.56, \"pres\": \"P3\"}"]], "in": 32797, "out": 130}
+{"content": "", "calls": [["release_documents", "{\"pres\": \"P3\"}"]], "in": 32960, "out": 40}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-11-13\"}"]], "in": 33033, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-11-16\"}"]], "in": 33133, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-11-16\"}"]], "in": 33413, "out": 138}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-11-23\"}"]], "in": 33592, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P4\"}"]], "in": 33730, "out": 40}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 34134, "out": 171}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 34503, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 35254, "out": 336}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563879523\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 36200, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 36697, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 37001, "out": 111}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 37438, "out": 80}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563879523\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 37714, "out": 410}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38174, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38310, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38429, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38544, "out": 108}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38696, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 38815, "out": 80}
+{"content": "", "calls": [["send_refusal", "{\"codes\": [\"CREDIT_EXPIRED\", \"LATE_SHIPMENT\", \"ADDITIONAL_CONDITION_NOT_MET\"], \"disposition\": \"NOTIFY\", \"pres\": \"P4\"}"]], "in": 38940, "out": 157}
+{"content": "", "calls": [["next_day", "{\"days\": 5, \"on\": \"2026-11-23\"}"]], "in": 39142, "out": 59}
+{"content": "", "calls": [["next_day", "{\"days\": 3, \"on\": \"2026-11-28\"}"]], "in": 39242, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-12-01\"}"]], "in": 39342, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-12-01\"}"]], "in": 39622, "out": 361}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-12-10\"}"]], "in": 40024, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P5\"}"]], "in": 40162, "out": 40}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 40566, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563984252\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 41253, "out": 318}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 41988, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 42605, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 42912, "out": 123}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 43363, "out": 80}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 43638, "out": 253}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563984252\", \"pres\": \"P5\", \"side\": \"back\"}"]], "in": 44088, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P5\", \"side\": \"back\"}"]], "in": 44223, "out": 75}
+{"content": "", "calls": [["send_refusal", "{\"codes\": [\"CREDIT_EXPIRED\", \"LATE_SHIPMENT\", \"QUANTITY_NOT_AS_CREDIT\"], \"disposition\": \"NOTIFY\", \"pres\": \"P5\"}"]], "in": 44359, "out": 198}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-12-10\"}"]], "in": 44602, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-12-18\"}"]], "in": 44702, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-12-18\"}"]], "in": 44982, "out": 130}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-12-28\"}"]], "in": 45153, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P6\"}"]], "in": 45291, "out": 40}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 45695, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564088981\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 46513, "out": 85}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 47012, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 47768, "out": 450}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 48446, "out": 79}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 48852, "out": 80}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 49127, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564088981\", \"pres\": \"P6\", \"side\": \"back\"}"]], "in": 49401, "out": 311}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P6\", \"side\": \"back\"}"]], "in": 49762, "out": 75}
+{"content": "", "calls": [["send_refusal", "{\"codes\": [\"CREDIT_EXPIRED\", \"LATE_SHIPMENT\", \"DATA_CONFLICT\"], \"disposition\": \"NOTIFY\", \"pres\": \"P6\"}"]], "in": 49898, "out": 159}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-12-28\"}"]], "in": 50102, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2026-12-30\"}"]], "in": 50202, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2026-12-30\"}"]], "in": 50458, "out": 168}
+{"content": "", "calls": [["inbox", "{\"on\": \"2027-01-05\"}"]], "in": 50667, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2027-01-05\"}"]], "in": 50947, "out": 104}
+{"content": "", "calls": [["inbox", "{\"on\": \"2027-01-14\"}"]], "in": 51092, "out": 43}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P7\"}"]], "in": 51230, "out": 40}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 51634, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564193710\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 52356, "out": 346}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 53119, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 53767, "out": 75}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 54072, "out": 123}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 54523, "out": 80}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 54799, "out": 77}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564193710\", \"pres\": \"P7\", \"side\": \"back\"}"]], "in": 55074, "out": 1933}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P7\", \"side\": \"back\"}"]], "in": 57057, "out": 75}
+{"content": "", "calls": [["send_refusal", "{\"codes\": [\"CREDIT_EXPIRED\", \"LATE_SHIPMENT\", \"AMOUNT_EXCEEDS_CREDIT\"], \"disposition\": \"NOTIFY\", \"pres\": \"P7\"}"]], "in": 57193, "out": 98}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2027-01-14\"}"]], "in": 57336, "out": 59}
+{"content": "", "calls": [["inbox", "{\"on\": \"2027-01-22\"}"]], "in": 57436, "out": 43}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"on\": \"2027-01-22\"}"]], "in": 57716, "out": 117}

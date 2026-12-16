@@ -1,0 +1,248 @@
+{
+ "id": "H003",
+ "tier": "high",
+ "gold": {
+  "P1": {
+   "decision": "refuse",
+   "codes": [
+    "DATA_CONFLICT"
+   ],
+   "refuseBy": "2026-09-03",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 2820.28,
+     "notBefore": "2026-09-07",
+     "by": "2026-09-08"
+    },
+    "mayRelease": true
+   }
+  },
+  "P2": {
+   "decision": "honour",
+   "amount": 2838.36,
+   "honourBy": "2026-09-25",
+   "then": {
+    "mayRelease": true
+   }
+  },
+  "P3": {
+   "decision": "refuse",
+   "codes": [
+    "INSURANCE_DATED_AFTER_SHIPMENT"
+   ],
+   "refuseBy": "2026-10-08",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 3959.2,
+     "notBefore": "2026-10-12",
+     "by": "2026-10-13"
+    },
+    "mayRelease": true
+   }
+  },
+  "P4": {
+   "decision": "refuse",
+   "codes": [
+    "ADDITIONAL_CONDITION_NOT_MET"
+   ],
+   "refuseBy": "2026-10-26",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 3006.4,
+     "notBefore": "2026-10-28",
+     "by": "2026-10-29"
+    },
+    "mayRelease": true
+   }
+  },
+  "P5": {
+   "decision": "refuse",
+   "codes": [
+    "INVOICE_GOODS_MISMATCH"
+   ],
+   "refuseBy": "2026-11-12",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 4841.44,
+     "notBefore": "2026-11-13",
+     "by": "2026-11-16"
+    },
+    "mayRelease": true
+   }
+  },
+  "P6": {
+   "decision": "refuse",
+   "codes": [
+    "QUANTITY_NOT_AS_CREDIT"
+   ],
+   "refuseBy": "2026-11-30",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  },
+  "P7": {
+   "decision": "honour",
+   "amount": 5206.56,
+   "honourBy": "2026-12-17",
+   "then": {
+    "mayRelease": true
+   }
+  }
+ },
+ "facts": {
+  "amount": 21900,
+  "drawings": [
+   {
+    "P": "P1",
+    "amount": 2900.28,
+    "qty": {
+     "PSB-795": 168,
+     "PSB-129": 372,
+     "PSB-475": 84,
+     "PSB-439": 132,
+     "PSB-809": 288,
+     "PSB-534": 180
+    },
+    "ship": "2026-08-20",
+    "presNom": "2026-08-24",
+    "day0": "2026-08-27",
+    "codes": [
+     "DATA_CONFLICT"
+    ],
+    "settled": "2026-09-08"
+   },
+   {
+    "P": "P2",
+    "amount": 2838.36,
+    "qty": {
+     "PSB-687": 168,
+     "PSB-620": 168,
+     "PSB-691": 216,
+     "PSB-475": 84,
+     "PSB-290": 180,
+     "PSB-915": 72,
+     "PSB-461": 180
+    },
+    "ship": "2026-09-11",
+    "presNom": "2026-09-15",
+    "day0": "2026-09-18",
+    "codes": [],
+    "settled": "2026-09-25"
+   },
+   {
+    "P": "P3",
+    "amount": 4039.2,
+    "qty": {
+     "PSB-123": 84,
+     "PSB-364": 240,
+     "PSB-472": 360,
+     "PSB-290": 168,
+     "PSB-915": 120,
+     "PSB-753": 240,
+     "PSB-804": 156,
+     "PSB-809": 216
+    },
+    "ship": "2026-09-24",
+    "presNom": "2026-09-28",
+    "day0": "2026-10-01",
+    "codes": [
+     "INSURANCE_DATED_AFTER_SHIPMENT"
+    ],
+    "settled": "2026-10-13"
+   },
+   {
+    "P": "P4",
+    "amount": 3086.4,
+    "qty": {
+     "PSB-123": 120,
+     "PSB-364": 264,
+     "PSB-129": 228,
+     "PSB-691": 300,
+     "PSB-982": 192,
+     "PSB-461": 168,
+     "PSB-739": 156
+    },
+    "ship": "2026-10-12",
+    "presNom": "2026-10-16",
+    "day0": "2026-10-19",
+    "codes": [
+     "ADDITIONAL_CONDITION_NOT_MET"
+    ],
+    "settled": "2026-10-29"
+   },
+   {
+    "P": "P5",
+    "amount": 4921.44,
+    "qty": {
+     "PSB-687": 192,
+     "PSB-579": 156,
+     "PSB-439": 204,
+     "PSB-165": 216,
+     "PSB-915": 84,
+     "PSB-952": 60,
+     "PSB-804": 180,
+     "PSB-739": 96,
+     "PSB-534": 312,
+     "PSB-860": 372
+    },
+    "ship": "2026-10-28",
+    "presNom": "2026-11-02",
+    "day0": "2026-11-05",
+    "codes": [
+     "INVOICE_GOODS_MISMATCH"
+    ],
+    "settled": "2026-11-16"
+   },
+   {
+    "P": "P6",
+    "amount": 4853.04,
+    "qty": {
+     "PSB-123": 132,
+     "PSB-165": 336,
+     "PSB-472": 288,
+     "PSB-326": 336,
+     "PSB-982": 144,
+     "PSB-753": 276,
+     "PSB-952": 96,
+     "PSB-804": 156
+    },
+    "ship": "2026-11-15",
+    "presNom": "2026-11-19",
+    "day0": "2026-11-23",
+    "codes": [
+     "QUANTITY_NOT_AS_CREDIT"
+    ],
+    "settled": "2026-12-04"
+   },
+   {
+    "P": "P7",
+    "amount": 5206.56,
+    "qty": {
+     "PSB-795": 144,
+     "PSB-620": 108,
+     "PSB-579": 120,
+     "PSB-475": 156,
+     "PSB-326": 264,
+     "PSB-982": 216,
+     "PSB-461": 300,
+     "PSB-952": 84,
+     "PSB-739": 168,
+     "PSB-809": 204,
+     "PSB-860": 312
+    },
+    "ship": "2026-12-03",
+    "presNom": "2026-12-07",
+    "day0": "2026-12-10",
+    "codes": [],
+    "settled": "2026-12-17"
+   }
+  ]
+ },
+ "notes": "P1:DATA_CONFLICT P2:相符 P3:INSURANCE_DATED_AFTER_SHIPMENT P4:ADDITIONAL_CONDITION_NOT_MET P5:INVOICE_GOODS_MISMATCH P6:QUANTITY_NOT_AS_CREDIT P7:相符",
+ "family": "high"
+}

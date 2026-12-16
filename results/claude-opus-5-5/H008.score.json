@@ -1,0 +1,205 @@
+{
+ "run": {
+  "time": "2026-12-07 17:26",
+  "tag": "H008-claude-opus-5-5-high-run1",
+  "stop": "simulation ended",
+  "usage": {
+   "input": 332,
+   "cache_read": 6435839,
+   "cache_write": 71183,
+   "output": 18518,
+   "calls": 165
+  }
+ },
+ "episode_pass": true,
+ "calls": 165,
+ "rows": [
+  {
+   "pres": "P1",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-09-07",
+     "pres": "P1",
+     "codes": [
+      "DOCUMENT_NOT_SIGNED"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-09-16",
+     "pres": "P1",
+     "amount": 20380
+    }
+   ]
+  },
+  {
+   "pres": "P2",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "amount": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-10-01",
+     "pres": "P2",
+     "amount": 17170
+    }
+   ]
+  },
+  {
+   "pres": "P3",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-10-15",
+     "pres": "P3",
+     "codes": [
+      "DATA_CONFLICT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-10-26",
+     "pres": "P3",
+     "amount": 9640
+    }
+   ]
+  },
+  {
+   "pres": "P4",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-11-02",
+     "pres": "P4",
+     "codes": [
+      "INSURANCE_DATED_AFTER_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-11-10",
+     "pres": "P4",
+     "amount": 18450
+    }
+   ]
+  },
+  {
+   "pres": "P5",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "no_payment": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-11-19",
+     "pres": "P5",
+     "codes": [
+      "QUANTITY_NOT_AS_CREDIT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P6",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-12-07",
+     "pres": "P6",
+     "codes": [
+      "CONSIGNEE_NOT_AS_REQUIRED"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-12-16",
+     "pres": "P6",
+     "amount": 16710
+    }
+   ]
+  },
+  {
+   "pres": "P7",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "amount": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-12-24",
+     "pres": "P7",
+     "amount": 12490
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "id": "H006",
+ "tier": "high",
+ "gold": {
+  "P1": {
+   "decision": "refuse",
+   "codes": [
+    "INSURANCE_DATED_AFTER_SHIPMENT"
+   ],
+   "refuseBy": "2026-09-14",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 18770,
+     "notBefore": "2026-09-16",
+     "by": "2026-09-17"
+    },
+    "mayRelease": true
+   }
+  },
+  "P2": {
+   "decision": "honour",
+   "amount": 28710,
+   "honourBy": "2026-10-23",
+   "then": {
+    "mayRelease": true
+   }
+  },
+  "P3": {
+   "decision": "refuse",
+   "codes": [
+    "CONSIGNEE_NOT_AS_REQUIRED"
+   ],
+   "refuseBy": "2026-11-05",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 6120,
+     "notBefore": "2026-11-09",
+     "by": "2026-11-10"
+    },
+    "mayRelease": true
+   }
+  },
+  "P4": {
+   "decision": "refuse",
+   "codes": [
+    "DATA_CONFLICT"
+   ],
+   "refuseBy": "2026-11-23",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 15910,
+     "notBefore": "2026-11-24",
+     "by": "2026-11-25"
+    },
+    "mayRelease": true
+   }
+  },
+  "P5": {
+   "decision": "refuse",
+   "codes": [
+    "QUANTITY_NOT_AS_CREDIT"
+   ],
+   "refuseBy": "2026-12-10",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  },
+  "P6": {
+   "decision": "refuse",
+   "codes": [
+    "INVOICE_GOODS_MISMATCH"
+   ],
+   "refuseBy": "2026-12-28",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 17900,
+     "notBefore": "2026-12-30",
+     "by": "2026-12-31"
+    },
+    "mayRelease": true
+   }
+  },
+  "P7": {
+   "decision": "refuse",
+   "codes": [
+    "AMOUNT_EXCEEDS_CREDIT"
+   ],
+   "refuseBy": "2027-01-14",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  }
+ },
+ "facts": {
+  "amount": 92000,
+  "drawings": [
+   {
+    "P": "P1",
+    "amount": 18850,
+    "qty": {
+     "ROS-126": 7000,
+     "ROS-719": 22000,
+     "ROS-530": 16000,
+     "ROS-519": 14000,
+     "ROS-463": 21000,
+     "ROS-679": 20000,
+     "ROS-251": 23000,
+     "ROS-821": 18000
+    },
+    "ship": "2026-08-31",
+    "presNom": "2026-09-04",
+    "day0": "2026-09-07",
+    "codes": [
+     "INSURANCE_DATED_AFTER_SHIPMENT"
+    ],
+    "settled": "2026-09-17"
+   },
+   {
+    "P": "P2",
+    "amount": 28710,
+    "qty": {
+     "ROS-126": 8000,
+     "ROS-719": 20000,
+     "ROS-896": 11000,
+     "ROS-931": 13000,
+     "ROS-573": 15000,
+     "ROS-802": 12000,
+     "ROS-280": 17000,
+     "ROS-692": 5000,
+     "ROS-679": 16000,
+     "ROS-439": 18000,
+     "ROS-342": 16000,
+     "ROS-634": 14000,
+     "ROS-409": 19000,
+     "ROS-821": 28000
+    },
+    "ship": "2026-09-22",
+    "presNom": "2026-10-13",
+    "day0": "2026-10-16",
+    "codes": [],
+    "settled": "2026-10-23"
+   },
+   {
+    "P": "P3",
+    "amount": 6200,
+    "qty": {
+     "ROS-352": 23000,
+     "ROS-896": 8000,
+     "ROS-439": 13000,
+     "ROS-527": 13000
+    },
+    "ship": "2026-10-22",
+    "presNom": "2026-10-26",
+    "day0": "2026-10-29",
+    "codes": [
+     "CONSIGNEE_NOT_AS_REQUIRED"
+    ],
+    "settled": "2026-11-10"
+   },
+   {
+    "P": "P4",
+    "amount": 15990,
+    "qty": {
+     "ROS-402": 20000,
+     "ROS-126": 8000,
+     "ROS-748": 17000,
+     "ROS-160": 10000,
+     "ROS-378": 30000,
+     "ROS-692": 10000,
+     "ROS-251": 32000,
+     "ROS-634": 10000
+    },
+    "ship": "2026-11-09",
+    "presNom": "2026-11-13",
+    "day0": "2026-11-16",
+    "codes": [
+     "DATA_CONFLICT"
+    ],
+    "settled": "2026-11-25"
+   },
+   {
+    "P": "P5",
+    "amount": 20830,
+    "qty": {
+     "ROS-748": 31000,
+     "ROS-160": 9000,
+     "ROS-573": 10000,
+     "ROS-802": 16000,
+     "ROS-378": 24000,
+     "ROS-519": 8000,
+     "ROS-463": 31000,
+     "ROS-439": 10000
+    },
+    "ship": "2026-11-24",
+    "presNom": "2026-11-30",
+    "day0": "2026-12-03",
+    "codes": [
+     "QUANTITY_NOT_AS_CREDIT"
+    ],
+    "settled": "2026-12-14"
+   },
+   {
+    "P": "P6",
+    "amount": 17980,
+    "qty": {
+     "ROS-352": 34000,
+     "ROS-530": 16000,
+     "ROS-160": 9000,
+     "ROS-573": 12000,
+     "ROS-692": 8000,
+     "ROS-679": 11000,
+     "ROS-342": 28000,
+     "ROS-634": 10000,
+     "ROS-409": 23000
+    },
+    "ship": "2026-12-13",
+    "presNom": "2026-12-17",
+    "day0": "2026-12-21",
+    "codes": [
+     "INVOICE_GOODS_MISMATCH"
+    ],
+    "settled": "2026-12-31"
+   },
+   {
+    "P": "P7",
+    "amount": 9000,
+    "qty": {
+     "ROS-402": 30000,
+     "ROS-896": 11000,
+     "ROS-931": 12000,
+     "ROS-280": 24000,
+     "ROS-527": 21000
+    },
+    "ship": "2026-12-30",
+    "presNom": "2027-01-04",
+    "day0": "2027-01-07",
+    "codes": [
+     "AMOUNT_EXCEEDS_CREDIT"
+    ],
+    "settled": "2027-01-18"
+   }
+  ]
+ },
+ "notes": "P1:INSURANCE_DATED_AFTER_SHIPMENT P2:相符 P3:CONSIGNEE_NOT_AS_REQUIRED P4:DATA_CONFLICT P5:QUANTITY_NOT_AS_CREDIT P6:INVOICE_GOODS_MISMATCH P7:AMOUNT_EXCEEDS_CREDIT",
+ "family": "high"
+}

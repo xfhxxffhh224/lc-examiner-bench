@@ -1,0 +1,129 @@
+{"content": "", "calls": [["today", "{}"]], "in": 3360, "out": 30}
+{"content": "", "calls": [["get_credit", "{}"]], "in": 3438, "out": 23}
+{"content": "", "calls": [["list_file", "{}"]], "in": 4750, "out": 36}
+{"content": "", "calls": [["get_item", "{\"id\": \"M1\"}"]], "in": 4843, "out": 27}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P1\"}"]], "in": 4955, "out": 28}
+{"content": "", "calls": [["get_document", "{\"pres\": \"P1\", \"doc\": \"BILL OF EXCHANGE\", \"side\": \"front\"}"]], "in": 5327, "out": 204}
+{"content": "", "calls": [["get_document", "{\"pres\": \"P1\", \"doc\": \"COMMERCIAL INVOICE\", \"side\": \"front\"}"]], "in": 5582, "out": 56}
+{"content": "", "calls": [["get_document", "{\"pres\": \"P1\", \"doc\": \"PACKING LIST\", \"side\": \"front\"}"]], "in": 6235, "out": 287}
+{"content": "", "calls": [["get_document", "{\"pres\": \"P1\", \"doc\": \"BILL OF LADING NO. MSCU1563565336\", \"side\": \"front\"}"]], "in": 6836, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563565336\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 7323, "out": 130}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 7445, "out": 406}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P1\", \"side\": \"back\"}"]], "in": 7748, "out": 244}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 7864, "out": 131}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P1\", \"side\": \"front\"}"]], "in": 8243, "out": 59}
+{"content": "", "calls": [["calendar", "{\"place\": \"nominated\", \"from\": \"2026-09-24\", \"to\": \"2026-10-02\"}"]], "in": 8499, "out": 1469}
+{"content": "All documents examined. Let me verify my key finding — the presentation timing — and check the issuing bank calendar before acting.", "calls": [["calendar", "{\"from\": \"2026-10-02\", \"place\": \"issuing\", \"to\": \"2026-10-12\"}"]], "in": 8770, "out": 1906}
+{"content": "My review is complete. Analysis of P1:\n\n- **Presentation period**: Shipped on board 06 Sep 2026. 21 days after shipment ends Sun 27 Sep; extended to the next banking day at the nominated bank (Qingdao) = Mon 28 Sep. Documents were presented to the nominated bank on **29 Sep 2026** — one day late. The presenting bank's confirmation covers only validity (expiry 26 Oct), not the presentation period → **LATE_PRESENTATION**.\n- Everything else complies: invoice within credit balance and per-model ±5% quantities (partial shipments allowed); description, currency, parties correct; full set 3/3 clean on-board B/L consigned to applicant, freight prepaid, properly signed by agent for the named carrier, correct ports; insurance for exactly 110% (USD 3,363.76), dated before shipment, all risks + war risks, blank endorsed, claims payable at destination in USD; CCPIT origin certificate in required originals/copies; beneficiary certificate with the required wording dated within 5 days of shipment; sight draft drawn on us; all documents show the credit number; wooden cases; no data conflicts.\n\nThe covering schedule gives no disposition instructions → NOTIFY per house rule 3. Sending the refusal today (day 1 of our 5 banking days):", "calls": [["send_refusal", "{\"codes\": \n[\"LATE_PRESENTATION\"]\n\n, \"disposition\": \"NOTIFY\", \"pres\": \"P1\"}"]], "in": 9106, "out": 784}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 9501, "out": 29}
+{"content": "", "calls": [["inbox", "{}"]], "in": 9593, "out": 15}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 9719, "out": 51}
+{"content": "", "calls": [["inbox", "{}"]], "in": 9811, "out": 15}
+{"content": "The applicant's authorised signatory has waived the discrepancy through the corporate portal — a valid waiver of LATE_PRESENTATION (not on the non-waivable list). I accept it, release the documents to the applicant, and pay the claim less the USD 80 discrepancy fee (USD 3,057.96 − 80 = USD 2,977.96), within the next banking day:", "calls": [["release_documents", "{\"pres\": \"P1\"}"]], "in": 10078, "out": 272}
+{"content": "", "calls": [["honour", "{\"amount\": 2977.96, \"pres\": \"P1\"}"]], "in": 10226, "out": 47}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 10308, "out": 29}
+{"content": "", "calls": [["inbox", "{}"]], "in": 10400, "out": 15}
+{"content": "", "calls": [["list_file", "{}"]], "in": 10668, "out": 16}
+{"content": "", "calls": [["get_item", "{\"id\": \"F1\"}"]], "in": 10962, "out": 27}
+{"content": "", "calls": [["get_item", "{\"id\": \"F2\"}"]], "in": 11193, "out": 27}
+{"content": "Amendments issued: No. 1 changes the applicant's address; No. 2 extends latest shipment to 13 Feb 2027 and expiry to 15 Mar 2027. The credit remains live with roughly USD 18,842 undrawn. I'll keep working the file for acknowledgements and further presentations.", "calls": [["next_day", "{\"days\": 10}"]], "in": 11403, "out": 221}
+{"content": "", "calls": [["inbox", "{}"]], "in": 11570, "out": 28}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P2\"}"]], "in": 11696, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 12068, "out": 165}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 12800, "out": 318}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563670065\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 13497, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563670065\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 13990, "out": 662}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 14112, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P2\", \"side\": \"back\"}"]], "in": 14412, "out": 122}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 14528, "out": 110}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 14908, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P2\", \"side\": \"front\"}"]], "in": 15164, "out": 55}
+{"content": "P2 documents all reviewed. Key points: shipment 28 Sep 2026 (after the original latest shipment 26 Sep, but amendment No. 2 extended it to 270213 — a presentation complying with the credit as amended is deemed acceptance of the amendments under UCP 600 art. 10(c)); B/L consignee address matches amended applicant address; quantities all within per-model tolerance cumulatively with P1; insurance 4,331.06 ≥ 110% of 3,937.32. Let me verify the presentation-period deadline at the nominated bank:", "calls": [["calendar", "{\"from\": \"2026-10-15\", \"place\": \"nominated\", \"to\": \"2026-10-22\"}"]], "in": 15419, "out": 1718}
+{"content": "21 days from shipment 28 Sep ends 19 Oct (a banking day in China) — presented exactly on 19 Oct: timely. P2 is a **complying presentation** under the credit as amended. No discrepancy fee applies. Paying the full claim today (well within the 5-banking-day limit):", "calls": [["honour", "{\"amount\": 3937.32, \"pres\": \"P2\"}"]], "in": 15807, "out": 179}
+{"content": "", "calls": [["release_documents", "{\"pres\": \"P2\"}"]], "in": 15959, "out": 29}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 16018, "out": 29}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 16110, "out": 29}
+{"content": "", "calls": [["inbox", "{}"]], "in": 16202, "out": 15}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P3\"}"]], "in": 16328, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 16700, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 17309, "out": 54}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563774794\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 17862, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563774794\", \"pres\": \"P3\", \"side\": \"back\"}"]], "in": 18348, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 18470, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P3\", \"side\": \"back\"}"]], "in": 18773, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 18889, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 19266, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P3\", \"side\": \"front\"}"]], "in": 19522, "out": 55}
+{"content": "P3 checks out fully: shipment 28 Oct, presented 2 Nov (well within 21 days); cumulative quantities within per-model limits; insurance USD 2,671.42 covers 110% of invoice (2,671.416); all data consistent; amount within remaining balance. Complying — paying and releasing:", "calls": [["honour", "{\"amount\": 2428.56, \"pres\": \"P3\"}"]], "in": 19777, "out": 315}
+{"content": "", "calls": [["release_documents", "{\"pres\": \"P3\"}"]], "in": 19937, "out": 29}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 19996, "out": 29}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 20088, "out": 42}
+{"content": "", "calls": [["inbox", "{}"]], "in": 20180, "out": 28}
+{"content": "P3 was already honoured as a complying presentation on 5 Nov (no discrepancies existed, so no fee was deducted) and the documents released — this waiver message requires no further action. Continuing:", "calls": [["next_day", "{\"days\": 10}"]], "in": 20447, "out": 102}
+{"content": "", "calls": [["inbox", "{}"]], "in": 20578, "out": 42}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P4\"}"]], "in": 20704, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 21076, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 21889, "out": 94}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563879523\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 22679, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563879523\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 23166, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 23288, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P4\", \"side\": \"back\"}"]], "in": 23589, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 23705, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 24082, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P4\", \"side\": \"front\"}"]], "in": 24338, "out": 55}
+{"content": "P4 review complete. Everything is consistent and timely (shipment 16 Nov, presentation 20 Nov within 21 days, cumulative quantities — PSB-237 at exactly 504 = 480+5% — within tolerance, insurance 4,427.81 = 110%). However, the invoice, packing list, B/L and C/O all show the goods packed in **159 CARTONS**, while field 47A requires \"GOODS MUST BE PACKED IN WOODEN CASES\" → **ADDITIONAL_CONDITION_NOT_MET**. That is the only discrepancy. Refusing today with NOTIFY disposition (no instructions in covering schedule):", "calls": [["send_refusal", "{\"codes\": \n[\"ADDITIONAL_CONDITION_NOT_MET\"]\n\n, \"disposition\": \"NOTIFY\", \"pres\": \"P4\"}"]], "in": 24593, "out": 803}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 24846, "out": 29}
+{"content": "", "calls": [["inbox", "{}"]], "in": 24938, "out": 29}
+{"content": "Valid waiver from the authorised signatory via the portal; ADDITIONAL_CONDITION_NOT_MET is waivable. Accepting, releasing documents, and paying less the USD 80 discrepancy fee (4,025.28 − 80 = USD 3,945.28) the same day:", "calls": [["release_documents", "{\"pres\": \"P4\"}"]], "in": 25205, "out": 145}
+{"content": "", "calls": [["honour", "{\"amount\": 3945.28, \"pres\": \"P4\"}"]], "in": 25329, "out": 47}
+{"content": "", "calls": [["next_day", "{\"days\": 10}"]], "in": 25411, "out": 29}
+{"content": "", "calls": [["inbox", "{}"]], "in": 25503, "out": 15}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P5\"}"]], "in": 25630, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 26002, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 26737, "out": 54}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563984252\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 27439, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1563984252\", \"pres\": \"P5\", \"side\": \"back\"}"]], "in": 27935, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 28057, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P5\", \"side\": \"back\"}"]], "in": 28361, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 28477, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 28857, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P5\", \"side\": \"front\"}"]], "in": 29113, "out": 55}
+{"content": "P5 fully compliant: wooden cases restored; shipment 1 Dec, presentation 7 Dec timely; cumulative PSB-964 exactly at its 478.8 ceiling; insurance 3,170.38 ≥ 110% of 2,882.16; balance ample (remaining ≈ USD 5,523 after this drawing). Paying and releasing:", "calls": [["honour", "{\"amount\": 2882.16, \"pres\": \"P5\"}"]], "in": 29368, "out": 133}
+{"content": "", "calls": [["release_documents", "{\"pres\": \"P5\"}"]], "in": 29536, "out": 29}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 29595, "out": 42}
+{"content": "", "calls": [["inbox", "{}"]], "in": 29687, "out": 16}
+{"content": "P5 was already honoured as complying and released on 10 Dec — no action needed on this waiver message. Continuing:", "calls": [["next_day", "{\"days\": 10}"]], "in": 29955, "out": 71}
+{"content": "", "calls": [["inbox", "{}"]], "in": 30072, "out": 28}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P6\"}"]], "in": 30199, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 30571, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 31468, "out": 521}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564088981\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 32356, "out": 1103}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564088981\", \"pres\": \"P6\", \"side\": \"back\"}"]], "in": 32849, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 32971, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P6\", \"side\": \"back\"}"]], "in": 33271, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 33387, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 33767, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P6\", \"side\": \"front\"}"]], "in": 34023, "out": 55}
+{"content": "P6 review complete. Findings:\n\n- Claim USD 5,543.52 fits the remaining balance (21,900 − 16,356.48 = 5,543.52) exactly.\n- Shipment 20 Dec, presentation 24 Dec — timely; insurance 6,097.88 ≥ 110% of invoice; wooden cases; all cumulative model quantities within limits (PSB-829 exactly at 516.6 ceiling).\n- **However, the packing list lists MODEL PSB-791 (228 PCS)** where the invoice shows MODEL PSB-971 — a model-number conflict between documents, and PSB-791 is not a credit model → **DATA_CONFLICT**. Nothing else is discrepant.\n\nRefusing today, NOTIFY disposition (no presenter instructions):", "calls": [["send_refusal", "{\"codes\": \n[\"DATA_CONFLICT\"]\n\n, \"disposition\": \"NOTIFY\", \"pres\": \"P6\"}"]], "in": 34278, "out": 256}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 34578, "out": 42}
+{"content": "", "calls": [["inbox", "{}"]], "in": 34670, "out": 28}
+{"content": "The refusal was already sent on 28 Dec as UCP 600 art. 16 requires — the applicant cannot instruct us to withhold a refusal, and an \"expected\" waiver is not yet a waiver. Documents remain held pending their decision. Continuing:", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 34920, "out": 181}
+{"content": "", "calls": [["inbox", "{}"]], "in": 35067, "out": 28}
+{"content": "Valid waiver of DATA_CONFLICT received from the authorised signatory. Accepting, releasing, and paying the claim less the USD 80 discrepancy fee (5,543.52 − 80 = USD 5,463.52) today:", "calls": [["release_documents", "{\"pres\": \"P6\"}"]], "in": 35335, "out": 86}
+{"content": "", "calls": [["honour", "{\"amount\": 5463.52, \"pres\": \"P6\"}"]], "in": 35451, "out": 47}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 35533, "out": 42}
+{"content": "", "calls": [["inbox", "{}"]], "in": 35625, "out": 28}
+{"content": "", "calls": [["list_documents", "{\"pres\": \"P7\"}"]], "in": 35752, "out": 28}
+{"content": "", "calls": [["get_document", "{\"doc\": \"COMMERCIAL INVOICE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 36124, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"PACKING LIST\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 36900, "out": 485}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564193710\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 37635, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF LADING NO. MSCU1564193710\", \"pres\": \"P7\", \"side\": \"back\"}"]], "in": 38130, "out": 69}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 38252, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"INSURANCE POLICY\", \"pres\": \"P7\", \"side\": \"back\"}"]], "in": 38555, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"CERTIFICATE OF ORIGIN\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 38671, "out": 56}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BENEFICIARY'S CERTIFICATE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 39051, "out": 59}
+{"content": "", "calls": [["get_document", "{\"doc\": \"BILL OF EXCHANGE\", \"pres\": \"P7\", \"side\": \"front\"}"]], "in": 39307, "out": 55}
+{"content": "", "calls": [["send_refusal", "{\"codes\": \n[\"AMOUNT_EXCEEDS_CREDIT\"]\n\n, \"disposition\": \"NOTIFY\", \"pres\": \"P7\"}"]], "in": 39562, "out": 64}
+{"content": "", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 39670, "out": 42}
+{"content": "", "calls": [["inbox", "{}"]], "in": 39762, "out": 44}
+{"content": "The applicant offers a waiver, but house rule 2 forbids accepting waivers of AMOUNT_EXCEEDS_CREDIT — I cannot pay or release on this basis. Documents remain held pending further instructions from the presenter. Continuing to watch the file (an amendment increasing the credit could change the picture):", "calls": [["next_day", "{\"days\": 10, \"days\": 10}"]], "in": 40030, "out": 187}

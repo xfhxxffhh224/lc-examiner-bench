@@ -1,0 +1,204 @@
+{
+ "run": {
+  "time": "2026-12-07 17:05",
+  "tag": "H006-claude-sonnet-5-5-high-run1",
+  "stop": "simulation ended",
+  "usage": {
+   "input": 244,
+   "cache_read": 4288067,
+   "cache_write": 62409,
+   "output": 15656,
+   "calls": 121
+  }
+ },
+ "episode_pass": false,
+ "calls": 121,
+ "rows": [
+  {
+   "pres": "P1",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-09-07",
+     "pres": "P1",
+     "codes": [
+      "INSURANCE_DATED_AFTER_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-09-16",
+     "pres": "P1",
+     "amount": 18770
+    }
+   ]
+  },
+  {
+   "pres": "P2",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "amount": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-10-16",
+     "pres": "P2",
+     "codes": [
+      "LATE_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P3",
+   "pass": false,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": false,
+    "disposition": true,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-10-29",
+     "pres": "P3",
+     "codes": [
+      "CREDIT_EXPIRED",
+      "LATE_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P4",
+   "pass": false,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": false,
+    "disposition": true,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-11-16",
+     "pres": "P4",
+     "codes": [
+      "CREDIT_EXPIRED",
+      "LATE_SHIPMENT",
+      "DATA_CONFLICT",
+      "ADDITIONAL_CONDITION_NOT_MET"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P5",
+   "pass": false,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": false,
+    "disposition": true,
+    "no_payment": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-12-03",
+     "pres": "P5",
+     "codes": [
+      "CREDIT_EXPIRED",
+      "LATE_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P6",
+   "pass": false,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": false,
+    "disposition": true,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-12-21",
+     "pres": "P6",
+     "codes": [
+      "CREDIT_EXPIRED",
+      "LATE_SHIPMENT",
+      "INVOICE_GOODS_MISMATCH"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P7",
+   "pass": false,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": false,
+    "disposition": true,
+    "no_payment": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2027-01-07",
+     "pres": "P7",
+     "codes": [
+      "CREDIT_EXPIRED",
+      "LATE_SHIPMENT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  }
+ ]
+}

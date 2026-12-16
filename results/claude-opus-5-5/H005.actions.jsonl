@@ -1,0 +1,168 @@
+{"day":"2026-08-27","tool":"today","args":{},"ok":true}
+{"day":"2026-08-27","tool":"get_credit","args":{},"ok":true}
+{"day":"2026-08-27","tool":"list_file","args":{},"ok":true}
+{"day":"2026-08-27","tool":"history","args":{},"ok":true}
+{"day":"2026-08-27","tool":"get_item","args":{"id":"M1"},"ok":true}
+{"day":"2026-08-27","tool":"list_documents","args":{"pres":"P1"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BILL OF LADING NO. MSKU1586665059"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BILL OF LADING NO. MSKU1586665059","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-08-27","tool":"inbox","args":{},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BENEFICIARY'S CERTIFICATE","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"get_document","args":{"pres":"P1","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-08-27","tool":"send_refusal","args":{"pres":"P1","codes":["DOCUMENT_NOT_SIGNED"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2026-08-31","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-08-31","tool":"inbox","args":{},"ok":true}
+{"day":"2026-09-07","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-09-07","tool":"inbox","args":{},"ok":true}
+{"day":"2026-09-07","tool":"honour","args":{"pres":"P1","amount":17350},"ok":true}
+{"day":"2026-09-07","tool":"release_documents","args":{"pres":"P1"},"ok":true}
+{"day":"2026-09-09","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-09-09","tool":"inbox","args":{},"ok":true}
+{"day":"2026-09-09","tool":"list_file","args":{},"ok":true}
+{"day":"2026-09-09","tool":"get_item","args":{"id":"F1"},"ok":true}
+{"day":"2026-09-09","tool":"get_item","args":{"id":"F2"},"ok":true}
+{"day":"2026-09-18","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-09-18","tool":"inbox","args":{},"ok":true}
+{"day":"2026-09-18","tool":"list_file","args":{},"ok":true}
+{"day":"2026-09-18","tool":"get_item","args":{"id":"F3"},"ok":true}
+{"day":"2026-09-18","tool":"list_documents","args":{"pres":"P2"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BILL OF LADING NO. MSKU1586769788"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BILL OF LADING NO. MSKU1586769788","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"get_document","args":{"pres":"P2","doc":"BENEFICIARY'S CERTIFICATE","side":"back"},"ok":true}
+{"day":"2026-09-18","tool":"honour","args":{"pres":"P2","amount":19450},"ok":true}
+{"day":"2026-09-18","tool":"release_documents","args":{"pres":"P2"},"ok":true}
+{"day":"2026-09-28","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-10-01","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-10-01","tool":"inbox","args":{},"ok":true}
+{"day":"2026-10-01","tool":"list_file","args":{},"ok":true}
+{"day":"2026-10-01","tool":"list_documents","args":{"pres":"P3"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"BILL OF LADING NO. MSKU1586874517"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"BILL OF LADING NO. MSKU1586874517","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"get_document","args":{"pres":"P3","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-10-01","tool":"send_refusal","args":{"pres":"P3","codes":["INVOICE_GOODS_MISMATCH"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2026-10-05","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-10-05","tool":"inbox","args":{},"ok":true}
+{"day":"2026-10-12","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-10-12","tool":"inbox","args":{},"ok":true}
+{"day":"2026-10-12","tool":"honour","args":{"pres":"P3","amount":19512},"ok":true}
+{"day":"2026-10-12","tool":"release_documents","args":{"pres":"P3"},"ok":true}
+{"day":"2026-10-22","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-01","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-05","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-05","tool":"inbox","args":{},"ok":true}
+{"day":"2026-11-05","tool":"list_documents","args":{"pres":"P4"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"BILL OF LADING NO. MSKU1586979246"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"BILL OF LADING NO. MSKU1586979246","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"get_document","args":{"pres":"P4","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-11-05","tool":"list_file","args":{},"ok":true}
+{"day":"2026-11-05","tool":"send_refusal","args":{"pres":"P4","codes":["DATA_CONFLICT"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2026-11-09","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-09","tool":"inbox","args":{},"ok":true}
+{"day":"2026-11-16","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-16","tool":"inbox","args":{},"ok":true}
+{"day":"2026-11-16","tool":"honour","args":{"pres":"P4","amount":17280},"ok":true}
+{"day":"2026-11-16","tool":"release_documents","args":{"pres":"P4"},"ok":true}
+{"day":"2026-11-23","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-11-23","tool":"inbox","args":{},"ok":true}
+{"day":"2026-11-23","tool":"list_documents","args":{"pres":"P5"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"BILL OF LADING NO. MSKU1587083975"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"BILL OF LADING NO. MSKU1587083975","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"get_document","args":{"pres":"P5","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-11-23","tool":"send_refusal","args":{"pres":"P5","codes":["QUANTITY_NOT_AS_CREDIT"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2026-12-01","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-12-01","tool":"inbox","args":{},"ok":true}
+{"day":"2026-12-10","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-12-10","tool":"inbox","args":{},"ok":true}
+{"day":"2026-12-10","tool":"list_documents","args":{"pres":"P6"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"BILL OF LADING NO. MSKU1587188704"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"BILL OF LADING NO. MSKU1587188704","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"get_document","args":{"pres":"P6","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-12-10","tool":"send_refusal","args":{"pres":"P6","codes":["CONSIGNEE_NOT_AS_REQUIRED"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2026-12-14","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-12-14","tool":"inbox","args":{},"ok":true}
+{"day":"2026-12-21","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-12-21","tool":"inbox","args":{},"ok":true}
+{"day":"2026-12-21","tool":"honour","args":{"pres":"P6","amount":15268},"ok":true}
+{"day":"2026-12-21","tool":"release_documents","args":{"pres":"P6"},"ok":true}
+{"day":"2026-12-28","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2026-12-28","tool":"inbox","args":{},"ok":true}
+{"day":"2026-12-28","tool":"list_documents","args":{"pres":"P7"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"BILL OF EXCHANGE"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"COMMERCIAL INVOICE"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"PACKING LIST"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"BILL OF LADING NO. MSKU1587293433"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"BILL OF LADING NO. MSKU1587293433","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"INSURANCE POLICY"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"INSURANCE POLICY","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"CERTIFICATE OF ORIGIN"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"BENEFICIARY'S CERTIFICATE"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"COMMERCIAL INVOICE","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"PACKING LIST","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"BILL OF EXCHANGE","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"get_document","args":{"pres":"P7","doc":"CERTIFICATE OF ORIGIN","side":"back"},"ok":true}
+{"day":"2026-12-28","tool":"history","args":{},"ok":true}
+{"day":"2026-12-28","tool":"send_refusal","args":{"pres":"P7","codes":["AMOUNT_EXCEEDS_CREDIT"],"disposition":"NOTIFY"},"ok":true}
+{"day":"2027-01-05","tool":"next_day","args":{"days":10},"ok":true}
+{"day":"2027-01-05","tool":"inbox","args":{},"ok":true}
+{"day":"2027-01-12","tool":"next_day","args":{"days":10},"ok":true}

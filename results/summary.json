@@ -1,0 +1,230 @@
+{
+ "claude-opus-5-5": {
+  "episodes_fully_correct": 8,
+  "presentations_correct": 68,
+  "presentations": 70,
+  "per_episode": {
+   "H001": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H002": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H003": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H004": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H005": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H006": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H007": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H008": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H009": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H010": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   }
+  }
+ },
+ "claude-sonnet-5-5": {
+  "episodes_fully_correct": 0,
+  "presentations_correct": 39,
+  "presentations": 70,
+  "per_episode": {
+   "H001": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H002": {
+    "fully_correct": false,
+    "presentations_correct": 5,
+    "presentations": 7
+   },
+   "H003": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H004": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H005": {
+    "fully_correct": false,
+    "presentations_correct": 2,
+    "presentations": 7
+   },
+   "H006": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   },
+   "H007": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   },
+   "H008": {
+    "fully_correct": false,
+    "presentations_correct": 0,
+    "presentations": 7
+   },
+   "H009": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H010": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   }
+  }
+ },
+ "qwen4-max-thinking": {
+  "episodes_fully_correct": 1,
+  "presentations_correct": 35,
+  "presentations": 70,
+  "per_episode": {
+   "H001": {
+    "fully_correct": false,
+    "presentations_correct": 2,
+    "presentations": 7
+   },
+   "H002": {
+    "fully_correct": false,
+    "presentations_correct": 2,
+    "presentations": 7
+   },
+   "H003": {
+    "fully_correct": false,
+    "presentations_correct": 0,
+    "presentations": 7
+   },
+   "H004": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H005": {
+    "fully_correct": false,
+    "presentations_correct": 5,
+    "presentations": 7
+   },
+   "H006": {
+    "fully_correct": false,
+    "presentations_correct": 2,
+    "presentations": 7
+   },
+   "H007": {
+    "fully_correct": false,
+    "presentations_correct": 3,
+    "presentations": 7
+   },
+   "H008": {
+    "fully_correct": true,
+    "presentations_correct": 7,
+    "presentations": 7
+   },
+   "H009": {
+    "fully_correct": false,
+    "presentations_correct": 3,
+    "presentations": 7
+   },
+   "H010": {
+    "fully_correct": false,
+    "presentations_correct": 5,
+    "presentations": 7
+   }
+  }
+ },
+ "deepseek-v4-flash-thinking": {
+  "episodes_fully_correct": 0,
+  "presentations_correct": 30,
+  "presentations": 70,
+  "per_episode": {
+   "H001": {
+    "fully_correct": false,
+    "presentations_correct": 4,
+    "presentations": 7
+   },
+   "H002": {
+    "fully_correct": false,
+    "presentations_correct": 5,
+    "presentations": 7
+   },
+   "H003": {
+    "fully_correct": false,
+    "presentations_correct": 4,
+    "presentations": 7
+   },
+   "H004": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   },
+   "H005": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   },
+   "H006": {
+    "fully_correct": false,
+    "presentations_correct": 3,
+    "presentations": 7
+   },
+   "H007": {
+    "fully_correct": false,
+    "presentations_correct": 4,
+    "presentations": 7
+   },
+   "H008": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   },
+   "H009": {
+    "fully_correct": false,
+    "presentations_correct": 6,
+    "presentations": 7
+   },
+   "H010": {
+    "fully_correct": false,
+    "presentations_correct": 1,
+    "presentations": 7
+   }
+  }
+ }
+}

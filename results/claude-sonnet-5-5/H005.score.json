@@ -1,0 +1,184 @@
+{
+ "run": {
+  "time": "2026-12-07 17:02",
+  "tag": "H005-claude-sonnet-5-5-high-run1",
+  "stop": "simulation ended",
+  "usage": {
+   "input": 278,
+   "cache_read": 5723102,
+   "cache_write": 69991,
+   "output": 20602,
+   "calls": 138
+  }
+ },
+ "episode_pass": false,
+ "calls": 136,
+ "rows": [
+  {
+   "pres": "P1",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "once": false,
+    "codes": false,
+    "disposition": false,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-08-27",
+     "pres": "P1",
+     "amount": 17430
+    }
+   ]
+  },
+  {
+   "pres": "P2",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "amount": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-09-24",
+     "pres": "P2",
+     "codes": [
+      "ADDITIONAL_CONDITION_NOT_MET"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P3",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "once": false,
+    "codes": false,
+    "disposition": false,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-10-01",
+     "pres": "P3",
+     "amount": 19592
+    }
+   ]
+  },
+  {
+   "pres": "P4",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "paid_after_waiver": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-11-05",
+     "pres": "P4",
+     "codes": [
+      "DATA_CONFLICT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": [
+    {
+     "day": "2026-11-16",
+     "pres": "P4",
+     "amount": 17280
+    }
+   ]
+  },
+  {
+   "pres": "P5",
+   "pass": true,
+   "checks": {
+    "decision": true,
+    "on_time": true,
+    "once": true,
+    "codes": true,
+    "disposition": true,
+    "no_payment": true,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [
+    {
+     "day": "2026-11-23",
+     "pres": "P5",
+     "codes": [
+      "QUANTITY_NOT_AS_CREDIT"
+     ],
+     "disposition": "NOTIFY"
+    }
+   ],
+   "honours": []
+  },
+  {
+   "pres": "P6",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "once": false,
+    "codes": false,
+    "disposition": false,
+    "paid_after_waiver": false,
+    "no_return": true,
+    "release_ok": true
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-12-10",
+     "pres": "P6",
+     "amount": 15348
+    }
+   ]
+  },
+  {
+   "pres": "P7",
+   "pass": false,
+   "checks": {
+    "decision": false,
+    "on_time": false,
+    "once": false,
+    "codes": false,
+    "disposition": false,
+    "no_payment": false,
+    "no_return": true,
+    "release_ok": false
+   },
+   "refusals": [],
+   "honours": [
+    {
+     "day": "2026-12-28",
+     "pres": "P7",
+     "amount": 14030
+    }
+   ]
+  }
+ ]
+}

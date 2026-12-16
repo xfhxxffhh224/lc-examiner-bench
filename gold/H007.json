@@ -1,0 +1,254 @@
+{
+ "id": "H007",
+ "tier": "high",
+ "gold": {
+  "P1": {
+   "decision": "refuse",
+   "codes": [
+    "INVOICE_GOODS_MISMATCH"
+   ],
+   "refuseBy": "2026-09-14",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 3217,
+     "notBefore": "2026-09-15",
+     "by": "2026-09-16"
+    },
+    "mayRelease": true
+   }
+  },
+  "P2": {
+   "decision": "refuse",
+   "codes": [
+    "INSURANCE_DATED_AFTER_SHIPMENT"
+   ],
+   "refuseBy": "2026-10-01",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 5344.28,
+     "notBefore": "2026-10-02",
+     "by": "2026-10-05"
+    },
+    "mayRelease": true
+   }
+  },
+  "P3": {
+   "decision": "honour",
+   "amount": 8563.08,
+   "honourBy": "2026-10-29",
+   "then": {
+    "mayRelease": true
+   }
+  },
+  "P4": {
+   "decision": "refuse",
+   "codes": [
+    "DATA_CONFLICT"
+   ],
+   "refuseBy": "2026-11-12",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 4239.52,
+     "notBefore": "2026-11-13",
+     "by": "2026-11-16"
+    },
+    "mayRelease": true
+   }
+  },
+  "P5": {
+   "decision": "refuse",
+   "codes": [
+    "QUANTITY_NOT_AS_CREDIT"
+   ],
+   "refuseBy": "2026-11-30",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  },
+  "P6": {
+   "decision": "refuse",
+   "codes": [
+    "CONSIGNEE_NOT_AS_REQUIRED"
+   ],
+   "refuseBy": "2026-12-17",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 5157.36,
+     "notBefore": "2026-12-18",
+     "by": "2026-12-21"
+    },
+    "mayRelease": true
+   }
+  },
+  "P7": {
+   "decision": "refuse",
+   "codes": [
+    "AMOUNT_EXCEEDS_CREDIT"
+   ],
+   "refuseBy": "2027-01-04",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  }
+ },
+ "facts": {
+  "amount": 32300,
+  "drawings": [
+   {
+    "P": "P1",
+    "amount": 3297,
+    "qty": {
+     "LPL-295": 68,
+     "LPL-367": 36,
+     "LPL-731": 100,
+     "LPL-462": 72,
+     "LPL-689": 60,
+     "LPL-234": 48
+    },
+    "ship": "2026-08-29",
+    "presNom": "2026-09-02",
+    "day0": "2026-09-07",
+    "codes": [
+     "INVOICE_GOODS_MISMATCH"
+    ],
+    "settled": "2026-09-16"
+   },
+   {
+    "P": "P2",
+    "amount": 5424.28,
+    "qty": {
+     "LPL-807": 48,
+     "LPL-816": 44,
+     "LPL-596": 120,
+     "LPL-176": 64,
+     "LPL-408": 44,
+     "LPL-125": 116,
+     "LPL-230": 60,
+     "LPL-298": 44
+    },
+    "ship": "2026-09-15",
+    "presNom": "2026-09-21",
+    "day0": "2026-09-24",
+    "codes": [
+     "INSURANCE_DATED_AFTER_SHIPMENT"
+    ],
+    "settled": "2026-10-05"
+   },
+   {
+    "P": "P3",
+    "amount": 8563.08,
+    "qty": {
+     "LPL-590": 80,
+     "LPL-810": 64,
+     "LPL-957": 96,
+     "LPL-295": 48,
+     "LPL-807": 44,
+     "LPL-816": 28,
+     "LPL-462": 80,
+     "LPL-689": 48,
+     "LPL-234": 56,
+     "LPL-601": 100,
+     "LPL-130": 72,
+     "LPL-687": 56,
+     "LPL-230": 64,
+     "LPL-834": 36,
+     "LPL-298": 32
+    },
+    "ship": "2026-10-15",
+    "presNom": "2026-10-19",
+    "day0": "2026-10-22",
+    "codes": [],
+    "settled": "2026-10-29"
+   },
+   {
+    "P": "P4",
+    "amount": 4319.52,
+    "qty": {
+     "LPL-483": 88,
+     "LPL-630": 52,
+     "LPL-367": 40,
+     "LPL-408": 52,
+     "LPL-689": 52,
+     "LPL-125": 76,
+     "LPL-687": 100
+    },
+    "ship": "2026-10-28",
+    "presNom": "2026-11-02",
+    "day0": "2026-11-05",
+    "codes": [
+     "DATA_CONFLICT"
+    ],
+    "settled": "2026-11-16"
+   },
+   {
+    "P": "P5",
+    "amount": 2641.88,
+    "qty": {
+     "LPL-590": 76,
+     "LPL-816": 28,
+     "LPL-596": 96,
+     "LPL-834": 36
+    },
+    "ship": "2026-11-15",
+    "presNom": "2026-11-19",
+    "day0": "2026-11-23",
+    "codes": [
+     "QUANTITY_NOT_AS_CREDIT"
+    ],
+    "settled": "2026-12-04"
+   },
+   {
+    "P": "P6",
+    "amount": 5237.36,
+    "qty": {
+     "LPL-708": 72,
+     "LPL-483": 80,
+     "LPL-957": 116,
+     "LPL-295": 80,
+     "LPL-630": 40,
+     "LPL-462": 76,
+     "LPL-234": 48,
+     "LPL-687": 56
+    },
+    "ship": "2026-12-03",
+    "presNom": "2026-12-07",
+    "day0": "2026-12-10",
+    "codes": [
+     "CONSIGNEE_NOT_AS_REQUIRED"
+    ],
+    "settled": "2026-12-21"
+   },
+   {
+    "P": "P7",
+    "amount": 7195.48,
+    "qty": {
+     "LPL-708": 100,
+     "LPL-590": 60,
+     "LPL-810": 96,
+     "LPL-367": 32,
+     "LPL-731": 80,
+     "LPL-176": 108,
+     "LPL-601": 92,
+     "LPL-130": 112,
+     "LPL-230": 48,
+     "LPL-834": 24
+    },
+    "ship": "2026-12-20",
+    "presNom": "2026-12-24",
+    "day0": "2026-12-28",
+    "codes": [
+     "AMOUNT_EXCEEDS_CREDIT"
+    ],
+    "settled": "2027-01-08"
+   }
+  ]
+ },
+ "notes": "P1:INVOICE_GOODS_MISMATCH P2:INSURANCE_DATED_AFTER_SHIPMENT P3:相符 P4:DATA_CONFLICT P5:QUANTITY_NOT_AS_CREDIT P6:CONSIGNEE_NOT_AS_REQUIRED P7:AMOUNT_EXCEEDS_CREDIT",
+ "family": "high"
+}

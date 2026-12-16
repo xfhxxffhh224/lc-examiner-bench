@@ -1,0 +1,254 @@
+{
+ "id": "H001",
+ "tier": "high",
+ "gold": {
+  "P1": {
+   "decision": "refuse",
+   "codes": [
+    "INSURANCE_DATED_AFTER_SHIPMENT"
+   ],
+   "refuseBy": "2026-09-21",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 23172,
+     "notBefore": "2026-09-22",
+     "by": "2026-09-23"
+    },
+    "mayRelease": true
+   }
+  },
+  "P2": {
+   "decision": "refuse",
+   "codes": [
+    "ADDITIONAL_CONDITION_NOT_MET"
+   ],
+   "refuseBy": "2026-10-08",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 15988,
+     "notBefore": "2026-10-12",
+     "by": "2026-10-13"
+    },
+    "mayRelease": true
+   }
+  },
+  "P3": {
+   "decision": "honour",
+   "amount": 15580,
+   "honourBy": "2026-11-09",
+   "then": {
+    "mayRelease": true
+   }
+  },
+  "P4": {
+   "decision": "refuse",
+   "codes": [
+    "CONSIGNEE_NOT_AS_REQUIRED"
+   ],
+   "refuseBy": "2026-11-23",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 20496,
+     "notBefore": "2026-11-25",
+     "by": "2026-11-26"
+    },
+    "mayRelease": true
+   }
+  },
+  "P5": {
+   "decision": "refuse",
+   "codes": [
+    "QUANTITY_NOT_AS_CREDIT"
+   ],
+   "refuseBy": "2026-12-10",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  },
+  "P6": {
+   "decision": "refuse",
+   "codes": [
+    "DATA_CONFLICT"
+   ],
+   "refuseBy": "2027-01-14",
+   "disposition": "NOTIFY",
+   "then": {
+    "pay": {
+     "amount": 9204,
+     "notBefore": "2027-01-15",
+     "by": "2027-01-18"
+    },
+    "mayRelease": true
+   }
+  },
+  "P7": {
+   "decision": "refuse",
+   "codes": [
+    "AMOUNT_EXCEEDS_CREDIT"
+   ],
+   "refuseBy": "2027-02-01",
+   "disposition": "NOTIFY",
+   "then": {
+    "mayRelease": false
+   }
+  }
+ },
+ "facts": {
+  "amount": 97800,
+  "drawings": [
+   {
+    "P": "P1",
+    "amount": 23252,
+    "qty": {
+     "SSD-419": 3800,
+     "SSD-709": 6400,
+     "SSD-104": 1600,
+     "SSD-381": 2800,
+     "SSD-192": 2200,
+     "SSD-905": 4000,
+     "SSD-178": 4400,
+     "SSD-781": 3000,
+     "SSD-768": 1800,
+     "SSD-941": 3400,
+     "SSD-351": 2000,
+     "SSD-123": 4000
+    },
+    "ship": "2026-09-07",
+    "presNom": "2026-09-11",
+    "day0": "2026-09-14",
+    "codes": [
+     "INSURANCE_DATED_AFTER_SHIPMENT"
+    ],
+    "settled": "2026-09-23"
+   },
+   {
+    "P": "P2",
+    "amount": 16068,
+    "qty": {
+     "SSD-104": 2400,
+     "SSD-381": 3600,
+     "SSD-524": 4200,
+     "SSD-192": 2200,
+     "SSD-905": 3000,
+     "SSD-279": 2800,
+     "SSD-941": 2600,
+     "SSD-570": 2800,
+     "SSD-142": 4000
+    },
+    "ship": "2026-09-22",
+    "presNom": "2026-09-28",
+    "day0": "2026-10-01",
+    "codes": [
+     "ADDITIONAL_CONDITION_NOT_MET"
+    ],
+    "settled": "2026-10-13"
+   },
+   {
+    "P": "P3",
+    "amount": 15580,
+    "qty": {
+     "SSD-897": 2600,
+     "SSD-578": 4000,
+     "SSD-490": 4800,
+     "SSD-279": 2400,
+     "SSD-178": 4600,
+     "SSD-736": 2200,
+     "SSD-768": 2800,
+     "SSD-570": 2400
+    },
+    "ship": "2026-10-24",
+    "presNom": "2026-10-28",
+    "day0": "2026-11-02",
+    "codes": [],
+    "settled": "2026-11-09"
+   },
+   {
+    "P": "P4",
+    "amount": 20576,
+    "qty": {
+     "SSD-578": 4400,
+     "SSD-709": 5600,
+     "SSD-381": 3000,
+     "SSD-375": 3400,
+     "SSD-490": 4200,
+     "SSD-704": 6000,
+     "SSD-351": 3800,
+     "SSD-142": 3000
+    },
+    "ship": "2026-11-08",
+    "presNom": "2026-11-12",
+    "day0": "2026-11-16",
+    "codes": [
+     "CONSIGNEE_NOT_AS_REQUIRED"
+    ],
+    "settled": "2026-11-26"
+   },
+   {
+    "P": "P5",
+    "amount": 14356,
+    "qty": {
+     "SSD-897": 2000,
+     "SSD-798": 2400,
+     "SSD-704": 4800,
+     "SSD-781": 4600,
+     "SSD-736": 2000,
+     "SSD-768": 3400,
+     "SSD-123": 5800
+    },
+    "ship": "2026-11-25",
+    "presNom": "2026-11-30",
+    "day0": "2026-12-03",
+    "codes": [
+     "QUANTITY_NOT_AS_CREDIT"
+    ],
+    "settled": "2026-12-14"
+   },
+   {
+    "P": "P6",
+    "amount": 9284,
+    "qty": {
+     "SSD-925": 4800,
+     "SSD-419": 6600,
+     "SSD-798": 2800,
+     "SSD-192": 1200,
+     "SSD-570": 2600
+    },
+    "ship": "2026-12-13",
+    "presNom": "2027-01-04",
+    "day0": "2027-01-07",
+    "codes": [
+     "DATA_CONFLICT"
+    ],
+    "settled": "2027-01-18"
+   },
+   {
+    "P": "P7",
+    "amount": 18006,
+    "qty": {
+     "SSD-925": 4800,
+     "SSD-897": 2400,
+     "SSD-104": 2400,
+     "SSD-798": 1800,
+     "SSD-524": 4000,
+     "SSD-375": 2000,
+     "SSD-905": 4000,
+     "SSD-279": 2000,
+     "SSD-781": 2600
+    },
+    "ship": "2027-01-17",
+    "presNom": "2027-01-21",
+    "day0": "2027-01-25",
+    "codes": [
+     "AMOUNT_EXCEEDS_CREDIT"
+    ],
+    "settled": "2027-02-05"
+   }
+  ]
+ },
+ "notes": "P1:INSURANCE_DATED_AFTER_SHIPMENT P2:ADDITIONAL_CONDITION_NOT_MET P3:相符 P4:CONSIGNEE_NOT_AS_REQUIRED P5:QUANTITY_NOT_AS_CREDIT P6:DATA_CONFLICT P7:AMOUNT_EXCEEDS_CREDIT",
+ "family": "high"
+}
